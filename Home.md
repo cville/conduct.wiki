@@ -1,1 +1,1 @@
-Welcome to the conduct wiki!
+See [[the list of organizations using this code of conduct.|Organizations-using-this-code-of-conduct]]
