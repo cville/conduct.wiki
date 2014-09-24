@@ -1,1 +1,1 @@
-**[Central Virginia Javascript Meetup](cvjs.net)**
+**[Central Virginia Javascript Meetup](http://cvjs.net)**
