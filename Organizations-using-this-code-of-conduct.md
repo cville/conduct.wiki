@@ -1,1 +1,2 @@
-**[Central Virginia Javascript Meetup](http://cvjs.net)**
+- [Central Virginia Javascript Meetup](http://cvjs.net)
+- [Charlottesville beCamp](http://becamp.org/faq#rules)
