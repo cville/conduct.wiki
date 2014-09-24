@@ -1,2 +1,4 @@
 - [Central Virginia Javascript Meetup](http://cvjs.net)
 - [Charlottesville beCamp](http://becamp.org/faq#rules)
+- [Charlottesville Python Meetup Group](http://pycho.us)
+- [IRC #cville on freenode](irc://chat.freenode.net/cville)
