@@ -2,4 +2,5 @@
 - [Charlottesville beCamp](http://becamp.org/faq#rules)
 - [Charlottesville Python Meetup Group](http://pycho.us)
 - [IRC #cville on freenode](irc://chat.freenode.net/cville)
+- [Neon Guild](http://www.neonguild.org/)
 - [Startup Weekend Education & Hardware Hackathon - Charlottesville](http://www.up.co/communities/usa/charlottesville/startup-weekend/4482)
