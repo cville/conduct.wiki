@@ -4,3 +4,4 @@
 - [IRC #cville on freenode](irc://chat.freenode.net/cville)
 - [Neon Guild](http://www.neonguild.org/)
 - [Startup Weekend Education & Hardware Hackathon - Charlottesville](http://www.up.co/communities/usa/charlottesville/startup-weekend/4482)
+- [RailsSchool #cville](http://railsschool.org)
