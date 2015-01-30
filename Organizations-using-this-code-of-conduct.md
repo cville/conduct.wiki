@@ -5,3 +5,4 @@
 - [Neon Guild](http://www.neonguild.org/)
 - [Startup Weekend Education & Hardware Hackathon - Charlottesville](http://www.up.co/communities/usa/charlottesville/startup-weekend/4482)
 - [RailsSchool #cville](http://railsschool.org)
+- [Hack & Learn](http://www.meetup.com/hack-n-learn)
